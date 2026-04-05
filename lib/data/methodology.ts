@@ -24,9 +24,9 @@ export const methodology = {
     },
   ],
   sources: [
-    'Rapports officiels des banques',
+    'Rapports officiels des banques (BNP Paribas, Société Générale, Crédit Agricole)',
     'Rapports indépendants comme Banking on Climate Chaos',
-    'Publications de Reclaim Finance',
+    'Analyses de Reclaim Finance',
   ],
   lastUpdated: '2024-12-01',
 };

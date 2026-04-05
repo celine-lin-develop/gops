@@ -42,24 +42,38 @@ export const banks: Bank[] = [
     },
     sources: [
       {
-        title: 'Universal Registration Document 2024',
+        title: 'Financial Reports / Universal Registration Documents',
         publisher: 'BNP Paribas',
-        url: 'https://group.bnpparibas/en/finance/document/universal-registration-document-2024',
+        url: 'https://invest.bnpparibas/en/search/reports/documents/financial-reports',
         type: 'Official Report',
         year: 2024,
       },
       {
-        title: 'Climate Report',
+        title: 'Energy Transition and Climate Action',
         publisher: 'BNP Paribas',
-        url: 'https://group.bnpparibas/en/sustainable-development/climate',
+        url: 'https://group.bnpparibas/en/our-commitments/transitions/energy-transition-and-climate-action',
         type: 'Official Report',
         year: 2024,
       },
       {
-        title: 'Banking on Climate Chaos 2024',
-        publisher: 'Reclaim Finance',
-        url: 'https://reclaimfinance.org/site/en/2024/03/14/banking-on-climate-chaos-2024/',
-        type: 'Independent Report',
+        title: 'CSR Reports and Publications',
+        publisher: 'BNP Paribas',
+        url: 'https://group.bnpparibas/en/group/publications/csr-documents',
+        type: 'Official Report',
+        year: 2024,
+      },
+      {
+        title: 'Climate Report 2024 Update',
+        publisher: 'BNP Paribas',
+        url: 'https://group.bnpparibas/en/news/bnp-paribas-continues-to-accelerate-the-financing-of-low-carbon-energies-and-makes-new-commitments-in-its-climate-report-2024',
+        type: 'Official Report',
+        year: 2024,
+      },
+      {
+        title: 'Sustainable Finance Progress in Figures',
+        publisher: 'BNP Paribas',
+        url: 'https://group.bnpparibas/en/our-commitments/sustainable-finance-follow-our-progress-in-figures',
+        type: 'Official Report',
         year: 2024,
       },
     ],
@@ -80,31 +94,10 @@ export const banks: Bank[] = [
     },
     sources: [
       {
-        title: 'Universal Registration Document 2024',
-        publisher: 'Société Générale',
-        url: 'https://www.societegenerale.com/en/finance/document/universal-registration-document-2024',
-        type: 'Official Report',
-        year: 2024,
-      },
-      {
         title: 'ESG Publications',
         publisher: 'Société Générale',
-        url: 'https://www.societegenerale.com/en/sustainable-development/esg-publications',
+        url: 'https://investors.societegenerale.com/en/financial-non-financial-information/non-financial-information/esg-publications',
         type: 'Official Report',
-        year: 2024,
-      },
-      {
-        title: 'NZBA Progress Report 2024',
-        publisher: 'Net Zero Banking Alliance',
-        url: 'https://www.nzba.net/progress-reports',
-        type: 'Independent Report',
-        year: 2024,
-      },
-      {
-        title: 'Banking on Climate Chaos 2024',
-        publisher: 'Reclaim Finance',
-        url: 'https://reclaimfinance.org/site/en/2024/03/14/banking-on-climate-chaos-2024/',
-        type: 'Independent Report',
         year: 2024,
       },
     ],
@@ -125,33 +118,46 @@ export const banks: Bank[] = [
     },
     sources: [
       {
-        title: 'Integrated Report 2023-2024',
+        title: 'Financial Publications',
         publisher: 'Crédit Agricole',
-        url: 'https://www.credit-agricole.com/en/finance/document/integrated-report-2023-2024',
+        url: 'https://www.credit-agricole.com/en/finance/financial-publications',
         type: 'Official Report',
         year: 2024,
       },
       {
-        title: 'Universal Registration Document 2024',
+        title: 'Regulated Information',
         publisher: 'Crédit Agricole',
-        url: 'https://www.credit-agricole.com/en/finance/document/universal-registration-document-2024',
+        url: 'https://www.credit-agricole.com/en/finance/regulated-information',
         type: 'Official Report',
         year: 2024,
       },
       {
-        title: 'Banking on Climate Chaos 2024',
-        publisher: 'Reclaim Finance',
-        url: 'https://reclaimfinance.org/site/en/2024/03/14/banking-on-climate-chaos-2024/',
-        type: 'Independent Report',
-        year: 2024,
+        title: 'Integrated Report',
+        publisher: 'Crédit Agricole',
+        url: 'https://rapport-integre.credit-agricole.com/wp-content/uploads/2025/05/PDF-print-EN_Rapport-integre-Credit-Agricole-S.A._150525.pdf',
+        type: 'Official Report',
+        year: 2025,
       },
     ],
   },
 ];
 
-export const getRecommendedBank = (): Bank => {
-  return banks.reduce((prev, current) => (prev.score > current.score) ? prev : current);
-};
+export const independentSources: Source[] = [
+  {
+    title: 'Banking on Climate Chaos',
+    publisher: 'Banking on Climate Chaos',
+    url: 'https://www.bankingonclimatechaos.org/',
+    type: 'Independent Analysis',
+    year: 2024,
+  },
+  {
+    title: 'Banking on Climate Chaos 2024 Analysis',
+    publisher: 'Reclaim Finance',
+    url: 'https://reclaimfinance.org/site/2024/05/16/banking-on-climate-chaos-2024/',
+    type: 'Independent Analysis',
+    year: 2024,
+  },
+];
 
 export const user = {
   email: process.env.API_USER_EMAIL || 'selma@gops.local',

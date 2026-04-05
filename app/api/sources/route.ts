@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { isAuthenticated } from '@/lib/auth';
-import { banks } from '@/lib/data';
+import { banks, independentSources } from '@/lib/data';
 import { methodology } from '@/lib/data/methodology';
 
 export async function GET() {
@@ -15,5 +15,5 @@ export async function GET() {
     lastUpdated: bank.lastUpdated,
   }));
 
-  return NextResponse.json({ bankSourceRegistry, methodology });
+  return NextResponse.json({ bankSourceRegistry, independentSources, methodology });
 }
